@@ -1,6 +1,6 @@
 Welcome to the QuizDeck-Client wiki!
 
-##### How do I?:
+##### How do I...
 - [create a page?](Creating-Pages)
 
 ##### Useful Links:
