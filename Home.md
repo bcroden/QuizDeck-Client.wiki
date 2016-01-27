@@ -1,5 +1,8 @@
 Welcome to the QuizDeck-Client wiki!
 
+##### General Info
+- [Project Structure](Project-Structure)
+
 ##### How do I...
 - [add a dependency?](Adding-Dependencies)
 - [create a page?](Creating-Pages)
