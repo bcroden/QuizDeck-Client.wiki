@@ -1,5 +1,3 @@
-# Creating Pages
-
 Let's say we want to create a new page at https://quizdeck.herokuapp.com/example
 
 - Create a new folder in `src/app/routes/` called `example/`.
