@@ -48,7 +48,7 @@ Let's say we want to create a new page at https://quizdeck.herokuapp.com/example
                 controller: 'exampleController',
                 controllerAs: 'example',
                 templateUrl: 'app/routes/example/example.html'
-            }
+            });
         }
     })();
     ```
