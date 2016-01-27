@@ -1,7 +1,7 @@
 Welcome to the QuizDeck-Client wiki!
 
 ##### How do I?:
-- [create a page?](create-page)
+- [create a page?](Creating-Pages)
 
 ##### Useful Links:
 - [Angular Documentation](https://docs.angularjs.org/api)
