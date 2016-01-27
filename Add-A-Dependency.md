@@ -1,5 +1,3 @@
-### Front End
-
 Our front-end dependencies are managed by [Bower](http://bower.io/). To add a new front-end dependency you will need bower installed.
 
 Open a terminal and type `$ npm install bower -g` to install it globally.
