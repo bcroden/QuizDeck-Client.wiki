@@ -1,6 +1,7 @@
 Welcome to the QuizDeck-Client wiki!
 
 ##### How do I...
+- [add a dependency?](Add-A-Dependency)
 - [create a page?](Creating-Pages)
 
 ##### Useful Links:
