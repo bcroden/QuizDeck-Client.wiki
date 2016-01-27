@@ -23,5 +23,5 @@ Let's say we want to use [jQuery](https://jquery.com/).
   - Add a new entry in the `files:` section of the `karma.conf.js` specifying the path to the new dependency.
 
 - (Optional) Update Angular dependency list.
-  - If the library you installed is an angular module (like [ngRoute](https://docs.angularjs.org/api/ngRoute)) you will need to tell angular that our app depends on this route.
+  - If the library you installed is an angular module (like [ngRoute](https://docs.angularjs.org/api/ngRoute)) you will need to tell angular that our app depends on this new module.
   - Add the module name to the dependency array specified in `src/app/app.module.js`.
