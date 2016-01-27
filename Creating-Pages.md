@@ -57,3 +57,15 @@ Let's say we want to create a new page at https://quizdeck.herokuapp.com/example
     - `controller:` specifies which controller to bind to this view.
     - `controllerAs:` specifies the alias for this controller in our template.
     - `templateUrl:` specifies the route to the html file containing the template for this route.
+
+- Now create a new partial sass file in `src/styles/routes` called `_example.scss`
+  - This will contain all of the css style rules for this page.
+  - It should contain:
+
+    ```
+    .example {
+        /* your sass here */
+    }
+    ```
+
+All of this code will get compiled, minified, and bundled into `app.min.js` and `app.min.css` in our `public/` folder for use on our production site.
