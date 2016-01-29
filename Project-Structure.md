@@ -5,7 +5,7 @@ This is an overview of the project structure for quizdeck.
     - `directives/`: Contains all of the js and html for each directive in our app and any tests if applicable.
     - `components/`: Contains all of the js and html for each component in our app and any tests if applicable.
     - `routes/`: Contains all of the js and html for each "page" in our app and any tests if applicable.
-    - `services/`: Contains all of the js and html for each service in our app and their tests.
+    - `services/`: Contains all of the js for each service in our app and their tests.
     - `app.module.js`: The "main" file for our angular code. This defines our app module and lists our dependencies.
   - `styles/`: Contains all of the sass used to style the site.
     - `components/`: Contains all of the sass used to style an instance of a particular component.
