@@ -11,3 +11,4 @@ Welcome to the QuizDeck-Client wiki!
 ##### Useful Links:
 - [Angular Documentation](https://docs.angularjs.org/api)
 - [John Papa Style Guide](https://github.com/johnpapa/angular-styleguide)
+- [Unit Testing with ng-describe](https://github.com/kensho/ng-describe#intro)
