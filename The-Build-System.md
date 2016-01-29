@@ -2,6 +2,8 @@ Our build tool for this app is [Gulp](http://gulpjs.com/). Gulp is a node.js pow
 
 Here is a list of tasks defined in our gulp file and what they do.
 
+All you should need for development is to run `$ gulp` this will run the default gulp task.
+
 | Task | Description |
 |-------|-------|
 | clean | Deletes our compiled/temp files from our workspace.| 
