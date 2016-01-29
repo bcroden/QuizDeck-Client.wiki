@@ -46,7 +46,7 @@ Let's say we want to create a new page at https://quizdeck.herokuapp.com/example
         function config($routeProvider) {
             $routeProvider.when('/example', {
                 controller: 'exampleController',
-                controllerAs: 'example',
+                controllerAs: 'ctrl',
                 templateUrl: 'app/routes/example/example.html'
             });
         }
