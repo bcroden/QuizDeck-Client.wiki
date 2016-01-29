@@ -2,7 +2,7 @@ Welcome to the QuizDeck-Client wiki!
 
 ##### General Info
 - [Project Structure](Project-Structure)
-- [Gulp](The-Build-System)
+- [The Build System](The-Build-System)
 
 ##### How do I...
 - [add a dependency?](Adding-Dependencies)
