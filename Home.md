@@ -10,5 +10,7 @@ Welcome to the QuizDeck-Client wiki!
 
 ##### Useful Links:
 - [Angular Documentation](https://docs.angularjs.org/api)
-- [John Papa Style Guide](https://github.com/johnpapa/angular-styleguide)
-- [Unit Testing with ng-describe](https://github.com/kensho/ng-describe#intro)
+- [John Papa Style Guide](https://github.com/johnpapa/angular-styleguide#angular-style-guide)
+- [Materialize CSS Framework](http://materializecss.com/)
+- [Angular-Materialize](http://krescruz.github.io/angular-materialize/)
+- [Unit Testing with Ng-Describe](https://github.com/kensho/ng-describe#ng-describe)
